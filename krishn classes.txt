@@ -1,0 +1,55 @@
+Act as an Expert UI/UX Designer and Senior Frontend Developer. Your task is to write the complete, production-ready HTML, CSS, and vanilla JavaScript code for a highly professional educational website named "Krishn Classes".
+
+Business Context:
+
+Name: Krishn Classes
+
+Mode of Teaching: 100% Online, exclusive 1-on-1 private sessions (no physical classes, customized timings tailored to each student).
+
+Contact Info: Phone: +91 9316370800 | Email: krishnclasses@gmail.com
+
+Logo: Leave a well-styled, clearly marked semantic <img src="logo-placeholder.png" class="logo" alt="Krishn Classes Logo"> tag for me to insert my provided logo later.
+
+Course Offerings:
+
+Spoken English
+
+Graphic Design (Mastering Canva, Photoshop, CorelDraw)
+
+UI & UX Design
+
+Web Development (HTML, CSS, JavaScript)
+
+Design & Aesthetic Requirements:
+
+Vibe: Highly professional and trustworthy, resembling a top-tier, modern university website, while maintaining a sleek, high-end web aesthetic.
+
+Color Palette (Strict Tri-Color Scheme): Limit the palette to exactly 3 core colors. Use a Deep Slate/Navy Blue (primary/trust), Crisp White (backgrounds/clarity), and an elegant accent color (like a soft Gold or striking Cyan/Teal to highlight buttons and active states).
+
+Typography: Import and use the 'Archivo' font from Google Fonts for a clean, highly readable, and modern UI/UX feel.
+
+Layout: Fully responsive (mobile, tablet, desktop) using modern CSS Flexbox and Grid.
+
+Required Sections & Features:
+
+Header: Sticky navigation bar with the Logo, Nav links, and a prominent "Enroll Now" button.
+
+Hero Section (with Carousel): A dynamic, auto-playing JavaScript image slider/carousel. It should highlight key selling points like "1-on-1 Personalized Online Learning" and "Master Industry-Ready Skills."
+
+Our Courses & Faculty: A professional grid layout displaying the 4 courses. Include a badge or text on each card emphasizing that a specialized, dedicated expert teacher handles that specific course.
+
+Our Students: A testimonial or alumni showcase section highlighting student success and the benefits of individualized time slots.
+
+Enquiry/Admissions Form: A clean, visually appealing form for prospective students to submit their details, desired course, and preferred time slot.
+
+Contact Us & Footer: A comprehensive, university-style footer displaying the phone number, email address, quick links, and a copyright notice.
+
+Technical Constraints:
+
+Use ONLY standard HTML5, modern CSS3 , Talwind , and vanilla JavaScript.
+
+Absolutely NO external CSS/JS frameworks or libraries (no Bootstrap, jQuery, or React).
+
+Provide the code in separate, clearly marked blocks (index.html, style.css, and script.js).
+
+Ensure the JavaScript handles the hero carousel logic, mobile hamburger menu toggle, and basic form submission alerts smoothly. Write clean, heavily commented code so I can easily update text and images.

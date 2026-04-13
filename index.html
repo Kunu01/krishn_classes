@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Krishn Classes - ">
+    <title>Krishn Classes</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo-link">
+                <!-- Semantic img tag for logo, as requested -->
+                <img src="logo-placeholder.png" alt="Krishn Classes Logo" class="logo">
+                <span class="logo-text">Krishn Classes</span>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="#courses" class="nav-link">Courses</a></li>
+                    <li class="nav-item"><a href="#testimonials" class="nav-link">Students</a></li>
+                    <li class="nav-item"><a href="#admissions" class="nav-link">Admissions</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="#admissions" class="btn btn-primary btn-sm">Enroll Now</a>
+                <button class="hamburger" id="hamburger" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section (Carousel) -->
+    <section class="hero" id="home">
+        <div class="carousel" id="hero-carousel">
+            <!-- Slide 1 -->
+            <div class="slide active">
+                <div class="slide-bg"
+                    style="background-image: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.85)), url('https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1920&auto=format&fit=crop');">
+                </div>
+                <div class="container slide-content">
+                    <span class="pill">100% Online Private Sessions</span>
+                    <h1 class="slide-title">Master Your Future with Personalized Learning</h1>
+                    <p class="slide-desc">Experience exclusive, 1-on-1 sessions tailored strictly to your pace and
+                        schedule with expert mentors.</p>
+                    <div class="slide-actions">
+                        <a href="#admissions" class="btn btn-primary">Start Your Journey</a>
+                        <a href="#courses" class="btn btn-outline">Explore Courses</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 2 -->
+            <div class="slide">
+                <div class="slide-bg"
+                    style="background-image: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.85)), url('https://images.unsplash.com/photo-1531403009284-440f080d1e12?q=80&w=1920&auto=format&fit=crop');">
+                </div>
+                <div class="container slide-content">
+                    <span class="pill">Expert Faculty</span>
+                    <h1 class="slide-title">Become an Industry-Ready Professional</h1>
+                    <p class="slide-desc">Our dedicated experts guide you through comprehensive, modern curriculums
+                        designed for real-world success.</p>
+                    <div class="slide-actions">
+                        <a href="#courses" class="btn btn-primary">View Curriculums</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3 -->
+            <div class="slide">
+                <div class="slide-bg"
+                    style="background-image: linear-gradient(rgba(30, 58, 138, 0.85), rgba(30, 58, 138, 0.85)), url('https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=1920&auto=format&fit=crop');">
+                </div>
+                <div class="container slide-content">
+                    <span class="pill">Flexible Timings</span>
+                    <h1 class="slide-title">Elevate Your Skills from Anywhere</h1>
+                    <p class="slide-desc">Premium education brought directly to your screen with completely customized
+                        timings.</p>
+                    <div class="slide-actions">
+                        <a href="#admissions" class="btn btn-primary">Join Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-controls">
+            <button class="carousel-btn prev-btn" id="prev-btn" aria-label="Previous Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <button class="carousel-btn next-btn" id="next-btn" aria-label="Next Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </div>
+
+        <div class="carousel-dots" id="carousel-dots">
+            <!-- Dots generated by JS -->
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="section" id="courses">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Premium Offerings</h2>
+                <p class="section-subtitle">Specially tailored courses led by dedicated industry experts in a
+                    distraction-free, 1-on-1 environment.</p>
+            </div>
+
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <div class="card-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=800&auto=format&fit=crop"
+                            alt="Spoken English" class="card-image">
+                        <div class="badge">Dedicated English Tutor</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Spoken English</h3>
+                        <p class="card-desc">Master fluent communication, perfect your pronunciation, and build
+                            unshakeable confidence in any professional or speaking setting.</p>
+                        <a href="#admissions" class="card-link">Enroll in English <svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <div class="card-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1626785774573-4b799315345d?q=80&w=800&auto=format&fit=crop"
+                            alt="Graphic Design" class="card-image">
+                        <div class="badge">Design Master Specialist</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Graphic Design</h3>
+                        <p class="card-desc">Learn to create stunning visuals and brand identities. Master
+                            industry-standard tools including Canva, Adobe Photoshop, and CorelDraw.</p>
+                        <a href="#admissions" class="card-link">Enroll in Design <svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <div class="card-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1541462608143-67571c6738dd?q=80&w=800&auto=format&fit=crop"
+                            alt="UI & UX Design" class="card-image">
+                        <div class="badge">Senior UX Expert</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">UI & UX Design</h3>
+                        <p class="card-desc">Craft beautiful, user-centric digital experiences. Learn deep insights into
+                            wireframing, prototyping, user research, and modern aesthetic principles.</p>
+                        <a href="#admissions" class="card-link">Enroll in UI/UX <svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card">
+                    <div class="card-image-wrap">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=800&auto=format&fit=crop"
+                            alt="Web Development" class="card-image">
+                        <div class="badge">Lead Code Instructor</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 class="card-title">Web Development</h3>
+                        <p class="card-desc">Build highly responsive, dynamic websites from scratch. Deep dive into
+                            modern HTML5, CSS3, and write powerful logic with Vanilla JavaScript.</p>
+                        <a href="#admissions" class="card-link">Enroll in Development <svg width="20" height="20"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                <polyline points="12 5 19 12 12 19"></polyline>
+                            </svg></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section bg-light" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Success Stories</h2>
+                <p class="section-subtitle">Hear from our alumni how the 1-on-1 private tracking drastically accelerated
+                    their skills.</p>
+            </div>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <svg class="quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"
+                            opacity="0.1" />
+                    </svg>
+                    <p class="testimonial-text">"The 1-on-1 sessions completely transformed my learning pace. The
+                        flexible timings meant I could balance my job and my studies perfectly. I built a stellar
+                        portfolio."</p>
+                    <div class="student-info">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=150&h=150&auto=format&fit=crop"
+                            alt="Student Priya" class="student-img">
+                        <div class="student-details">
+                            <h4 class="student-name">Priya S.</h4>
+                            <span class="student-course">UI/UX Design Graduate</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <svg class="quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"
+                            opacity="0.1" />
+                    </svg>
+                    <p class="testimonial-text">"My spoken English improved drastically in just a few months. The
+                        personalized attention and constant feedback is something you simply do not get in regular batch
+                        classes."</p>
+                    <div class="student-info">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=150&h=150&auto=format&fit=crop"
+                            alt="Student Rahul" class="student-img">
+                        <div class="student-details">
+                            <h4 class="student-name">Rahul M.</h4>
+                            <span class="student-course">Spoken English Student</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <svg class="quote-icon" width="40" height="40" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M14.017 18L14.017 10.609C14.017 4.905 17.748 1.039 23 0L23.995 2.151C21.563 3.068 20 5.789 20 8H24V18H14.017ZM0 18V10.609C0 4.905 3.748 1.038 9 0L9.996 2.151C7.563 3.068 6 5.789 6 8H9.983L9.983 18L0 18Z"
+                            opacity="0.1" />
+                    </svg>
+                    <p class="testimonial-text">"The Web Development curriculum is exceptionally relevant to current
+                        industry standards. My dedicated tutor walked me through complex Javascript concepts with
+                        extreme patience."</p>
+                    <div class="student-info">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=150&h=150&auto=format&fit=crop"
+                            alt="Student Amit" class="student-img">
+                        <div class="student-details">
+                            <h4 class="student-name">Amit K.</h4>
+                            <span class="student-course">Web Development Grad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Admissions Section -->
+    <section class="section" id="admissions">
+        <div class="container admission-container">
+            <div class="admission-content">
+                <h2 class="section-title" style="text-align: left;">Begin Your Journey Today</h2>
+                <p class="section-subtitle" style="text-align: left;">Fill out the form to express your interest. Our
+                    academic counselor will reach out to schedule an introductory call and lock in your customized
+                    hours.</p>
+
+                <ul class="benefit-list">
+                    <li>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-pink"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22v-3"></path>
+                            <path d="M12 19c-3.3 0-6-2.7-6-6 0-3.3 4-7 6-10 2 3 6 6.7 6 10 0 3.3-2.7 6-6 6z"></path>
+                            <path d="M6 13c-3 0-4 3-4 6 0 0 4 0 6-3"></path>
+                            <path d="M18 13c3 0 4 3 4 6 0 0-4 0-6-3"></path>
+                        </svg>
+                        <span>Exclusive 1-on-1 Mentorship</span>
+                    </li>
+                    <li>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-pink"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22v-3"></path>
+                            <path d="M12 19c-3.3 0-6-2.7-6-6 0-3.3 4-7 6-10 2 3 6 6.7 6 10 0 3.3-2.7 6-6 6z"></path>
+                            <path d="M6 13c-3 0-4 3-4 6 0 0 4 0 6-3"></path>
+                            <path d="M18 13c3 0 4 3 4 6 0 0-4 0-6-3"></path>
+                        </svg>
+                        <span>100% Online, Join from Anywhere</span>
+                    </li>
+                    <li>
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" class="text-pink"
+                            stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 22v-3"></path>
+                            <path d="M12 19c-3.3 0-6-2.7-6-6 0-3.3 4-7 6-10 2 3 6 6.7 6 10 0 3.3-2.7 6-6 6z"></path>
+                            <path d="M6 13c-3 0-4 3-4 6 0 0 4 0 6-3"></path>
+                            <path d="M18 13c3 0 4 3 4 6 0 0-4 0-6-3"></path>
+                        </svg>
+                        <span>Tailored Learning Pace & Timings</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="form-wrapper">
+                <form id="enquiry-form" class="enquiry-form">
+                    <h3 class="form-title">Admissions Enquiry</h3>
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" placeholder="John Doe" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="course">Interested Program</label>
+                        <select id="course" name="course" required>
+                            <option value="" disabled selected>Select a Course</option>
+                            <option value="spoken-english">Spoken English</option>
+                            <option value="graphic-design">Graphic Design</option>
+                            <option value="ui-ux-design">UI & UX Design</option>
+                            <option value="web-development">Web Development</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="timeSlot">Preferred Time Slot (Optional)</label>
+                        <input type="text" id="timeSlot" name="timeSlot" placeholder="e.g., Evenings after 6 PM">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Secure Your Spot</button>
+                    <p class="form-note">By submitting, you agree to our privacy policy and to receive communication
+                        regarding your admission.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="#" class="logo-link footer-logo-link">
+                        <img src="logo-placeholder.png" alt="Krishn Classes Logo" class="logo footer-logo">
+                        <span class="logo-text text-white">Krishn Classes</span>
+                    </a>
+                    <p class="footer-desc">Premium 1-on-1 private tutoring dedicated to building highly proficient,
+                        industry-ready professionals through personalized online education.</p>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#courses">Our Courses</a></li>
+                        <li><a href="#testimonials">Testimonials</a></li>
+                        <li><a href="#admissions">Admissions</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4 class="footer-heading">Contact Us</h4>
+                    <ul class="footer-contact-list">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                                </path>
+                            </svg>
+                            <a href="tel:+919316370800">+91 93163 70800</a>
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
+                                </path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <a href="mailto:krishnclasses@gmail.com">krishnclasses@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Krishn Classes. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
