@@ -107,7 +107,12 @@ img {
     z-index: 1;
 }
 
-/* Very faint, professional lotus watermark */
+/* Very faint, professional lotus watermark with subtle animation */
+@keyframes lotusFade {
+    from { opacity: 0; transform: translate(-50%, -45%) scale(0.9); }
+    to { opacity: 0.15; transform: translate(-50%, -50%) scale(1); }
+}
+
 .bg-light::before {
     content: '';
     position: absolute;
@@ -123,6 +128,7 @@ img {
     opacity: 0.15;
     pointer-events: none;
     z-index: -1;
+    animation: lotusFade 2s ease-out forwards;
 }
 
 .text-accent {
@@ -180,12 +186,24 @@ img {
 .btn-primary {
     background-color: var(--color-accent);
     color: var(--color-white);
+    box-shadow: 0 4px 14px 0 rgba(255, 153, 51, 0.39);
 }
 
 .btn-primary:hover {
     background-color: var(--color-accent-hover);
     transform: translateY(-2px);
-    box-shadow: var(--shadow-md);
+    box-shadow: 0 6px 20px rgba(255, 153, 51, 0.45);
+}
+
+/* Divine Glow Animation */
+@keyframes divineGlow {
+    0% { box-shadow: 0 0 5px rgba(255, 153, 51, 0.2); }
+    50% { box-shadow: 0 0 20px rgba(255, 153, 51, 0.5); }
+    100% { box-shadow: 0 0 5px rgba(255, 153, 51, 0.2); }
+}
+
+.btn-primary {
+    animation: divineGlow 3s infinite ease-in-out;
 }
 
 .btn-outline {
@@ -488,7 +506,8 @@ img {
 
 .course-card:hover {
     transform: translateY(-10px);
-    box-shadow: var(--shadow-lg);
+    box-shadow: var(--shadow-xl);
+    border-color: var(--color-accent);
 }
 
 .card-image-wrap {
